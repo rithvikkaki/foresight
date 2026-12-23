@@ -1,0 +1,1602 @@
+[
+ {
+  "mode": "normal",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 933.1147000048077,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 520.4892000037944,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 547.1503000007942,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 536.4163999984157,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 978.8708999985829,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 995.2754999976605,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 555.7976999989478,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 461.07990000018617,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 302.41380000370555,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 650.5214999997406,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 999.9666000003344,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 570.2131000070949,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 555.5955000018002,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 539.5753000047989,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 685.5225999970571,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 1045.1816000058898,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 544.2457999961334,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 530.9161000041058,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 556.1683000050834,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 539.5224999956554,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 1005.1088999971398,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 558.3251999996719,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 262.6780999926268,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 420.74289999436587,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 611.5673999956925,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 1051.546299997426,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 891.1024000044563,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 947.3770000040531,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": -379.0531999984523,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 815.7333000053768,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 1017.5113000004785,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 574.1313000035007,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 716.8214000048465,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 416.23089999484364,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 567.1715999997105,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 1142.1558000001824,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 575.1253999987966,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 140.96100000460865,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": -246.8665999986115,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 560.2910000015981,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 910.0768000062089,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 831.0281000085524,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 480.08410000329604,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 510.07270000263816,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 932.2673999995459,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 972.5981000010506,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 533.4972999989986,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 563.6270999966655,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 236.4363999950001,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 691.5918000013335,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 1015.3237000049558,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 566.9485000034911,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 560.8638000048813,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 570.5835000044317,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 984.297000002698,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 1001.4241000026232,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 534.2703000060283,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 539.0987000064342,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 554.1397000051802,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 538.0672000028426,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 1005.2129999967292,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 555.9749000021839,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 269.1345999992336,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 261.9159000023501,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 850.8807999969576,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 946.5221000064048,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 542.7336000066134,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 505.5811000056565,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": -343.0493999985629,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 15.124000005016569,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 969.7874000048614,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 585.8600999999908,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 426.7669000037131,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": -280.781699999352,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 982.1861000018544,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 905.9081000013975,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 600.7724000010057,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": -206.80459999857703,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": -641.7733999987831,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 547.5472000034642,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 911.7860000042128,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 488.28360000334214,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 502.1744999976363,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 534.607200002938,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 929.8653000078048,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 948.6533000017516,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 521.5901999981725,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 443.098399999144,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 293.09839999768883,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 689.1832999972394,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 1005.6161000029533,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 540.2909000040381,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 555.4792000039015,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 564.5461000021896,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 700.7510000039474,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 988.503500004299,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 545.4154000035487,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 535.6072000067797,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 574.4393999993918,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 1144.9360999977216,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 1002.8537000034703,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 560.1887999946484,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 436.68199999956414,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 48.04789999616332,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 872.2828999962076,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 958.1450000041514,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 523.7712000016472,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 529.288900004758,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": -374.7088999953121,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 792.3515000002226,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 938.140199999907,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 546.0027000008267,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 719.1541000065627,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": -375.8070999974734,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 915.440500000841,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 981.5570999999181,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 581.4858000085223,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 168.92299999744864,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": -640.9172999992734,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 635.9960999980103,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 921.2966000050073,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 567.6201000023866,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 540.58530000475,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 523.7678000048618,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "1_failed",
+  "gold": "3",
+  "right": true,
+  "ms": 860.4733000029228,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 942.5071999939973,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 519.5708999963244,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 479.72630000003846,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 247.66310000268277,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "2_correction",
+  "gold": "4",
+  "right": true,
+  "ms": 670.6168999953661,
+  "early_wrong": 1,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 1034.5277000087663,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 555.7867000024999,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 557.5566000043182,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 554.5409000042127,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "3_search",
+  "gold": "2",
+  "right": true,
+  "ms": 694.8350000020582,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 1106.3787000020966,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 547.5961000047391,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 555.0912000035169,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 542.843700000958,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "4_restart",
+  "gold": "8",
+  "right": true,
+  "ms": 532.5203000029433,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 844.587200001115,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 561.3105000011274,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 332.6755999951274,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 63.156600001093466,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "6_devices",
+  "gold": "6",
+  "right": true,
+  "ms": 881.9610999926226,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 938.4714000043459,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 544.9879000007058,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 530.497000007017,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": -384.37469999917084,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "7_assign",
+  "gold": "11",
+  "right": true,
+  "ms": 962.7614000055473,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 943.6192000066512,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 555.3404999955092,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 581.4453000057256,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": -386.9068999993033,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "8_vpn",
+  "gold": "4",
+  "right": true,
+  "ms": 1219.2504999984521,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 1010.3442000036011,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 566.914100003487,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": -205.10379999905126,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": -229.88939999777358,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful, saver",
+  "s": "9_create",
+  "gold": "1",
+  "right": true,
+  "ms": 552.2110000019893,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ }
+]

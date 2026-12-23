@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Foresight Demo</title>
+<style>
+  body { margin: 0; font: 15px/1.45 "Segoe UI", sans-serif; color: #1c2733; background: #f3f5f7; }
+  header { display: flex; gap: 12px; align-items: center; padding: 12px 20px; background: #fff; border-bottom: 1px solid #d9dfe5; }
+  header b { margin-right: auto; }
+  main { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; padding: 16px 20px; }
+  section { background: #fff; border: 1px solid #d9dfe5; border-radius: 6px; padding: 14px; }
+  h2 { font-size: 15px; margin: 0 0 10px; }
+  button, input { font: inherit; padding: 7px 12px; border: 1px solid #b9c3cd; border-radius: 4px; background: #fff; color: inherit; }
+  button:disabled { color: #9aa5b0; }
+  .on { border-color: #0b62b8; background: #e8f1fb; }
+  .row { display: flex; width: 100%; justify-content: space-between; margin-bottom: 8px; text-align: left; }
+  .stack button { display: block; margin-bottom: 8px; }
+  #status { padding: 10px 20px; background: #1c2733; color: #fff; }
+  #caption { margin: 0 20px 16px; padding: 12px 14px; font-size: 18px; background: #e8f1fb; border-radius: 6px; }
+</style>
+<header>
+  <b>IT Helpdesk</b>
+  <span id="clock"></span>
+  <input id="search" aria-label="Search tickets" placeholder="Search tickets">
+  <button data-say="Started a new ticket">New ticket</button>
+</header>
+<div id="status" role="status">Ready</div>
+<main>
+  <section><h2>Tickets</h2><div id="list"></div></section>
+  <section class="stack">
+    <h2 id="open">No ticket open</h2>
+    <button id="assign" disabled>Assign to me</button>
+    <button id="delete" disabled>Delete ticket</button>
+    <h2>Pages</h2>
+    <button data-say="Showing devices">Devices</button>
+    <button data-say="Showing reports">Reports</button>
+    <h2>Services</h2>
+    <button data-say="Restarted Print Spooler">Restart Print Spooler service</button>
+    <button data-say="Restarted VPN Gateway">Restart VPN Gateway service</button>
+  </section>
+</main>
+<!-- What the agent hears. Hidden from screen readers, so the agent never sees it as a control. -->
+<div id="caption" aria-hidden="true">Not listening</div>
+<script>
+  const $ = id => document.getElementById(id);
+  let tickets = [[4821, "Printer not working", "Failed"], [4822, "VPN drops every hour", "Open"], [4823, "Laptop overheating", "Closed"]];
+  let current = null, count = 0;
+  // The number makes every result different, so the agent can tell an action landed.
+  const say = text => $("status").textContent = `${text} (${++count})`;
+  function draw() {
+    const q = $("search").value.toLowerCase();
+    $("list").replaceChildren(...tickets.filter(t => t.join(" ").toLowerCase().includes(q)).map(t => {
+      const b = document.createElement("button");
+      b.className = "row" + (t[0] === current ? " on" : "");
+      b.setAttribute("aria-label", `Ticket ${t[0]}: ${t[1]}, ${t[2]}`);
+      b.innerHTML = `<span>#${t[0]} ${t[1]}</span><span>${t[2]}</span>`;
+      b.onclick = () => { current = t[0]; draw(); say(`Opened ticket ${t[0]}`); };
+      return b;
+    }));
+    $("open").textContent = current ? `Ticket ${current} open` : "No ticket open";
+    $("assign").disabled = $("delete").disabled = !current;
+  }
+  document.querySelectorAll("[data-say]").forEach(b => b.onclick = () => say(b.dataset.say));
+  $("search").oninput = () => { draw(); say(`Searched for ${$("search").value}`); };
+  $("assign").onclick = () => say(`Ticket ${current} assigned to you`);
+  $("delete").onclick = () => { const t = current; tickets = tickets.filter(x => x[0] !== t); current = null; draw(); say(`Deleted ticket ${t}`); };
+  // A clock that keeps ticking: the agent must not think again because of it.
+  setInterval(() => $("clock").textContent = new Date().toLocaleTimeString(), 1000);
+  draw();
+  if (location.protocol === "http:") {
+    const heard = new EventSource("/events");
+    heard.onmessage = e => $("caption").textContent = e.data;
+    heard.onerror = () => $("caption").textContent = "Not listening";
+  }
+</script>
+</html>

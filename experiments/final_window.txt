@@ -1,0 +1,33 @@
+Starting...
+1_failed.wav
+  button "Ticket 4821: Printer not working, Failed" -> Opened ticket 4821 (1)
+  button "Ticket 4821: Printer not working, Failed": 611 ms after your last word
+  heard "open the failed ticket" | 2 model calls
+7_assign.wav
+  button "Assign to me" -> Ticket 4821 assigned to you (2)
+  button "Assign to me": 425 ms after your last word
+  heard "assign this ticket to me" | 3 model calls
+2_correction.wav
+  button "Ticket 4822: VPN drops every hour, Open" -> Opened ticket 4822 (3)
+  button "Ticket 4822: VPN drops every hour, Open": 541 ms after your last word
+  heard "open the first ticket no the second one" | 3 model calls
+6_devices.wav
+  button "Devices" -> Showing devices (4)
+  button "Devices": 779 ms after your last word
+  heard "show me the devices tab" | 1 model calls
+4_restart.wav
+  button "Restart Print Spooler service" is risky. Say "yes" to go ahead, or "no".
+  button "Restart Print Spooler service": 809 ms after your last word
+  heard "restart the print service" | 3 model calls
+9_create.wav
+  button "New ticket" -> Started a new ticket (5)
+  button "New ticket": 701 ms after your last word
+  heard "create a new ticket for ravi" | 2 model calls
+8_vpn.wav
+  button "Ticket 4822: VPN drops every hour, Open" -> Opened ticket 4822 (6)
+  button "Ticket 4822: VPN drops every hour, Open": 594 ms after your last word
+  heard "open the vpn ticket and check it" | 1 model calls
+3_search.wav
+  field "Search tickets" -> Searched for printer not working (7)
+  field "Search tickets": 552 ms after your last word
+  heard "search for printer not working" | 3 model calls

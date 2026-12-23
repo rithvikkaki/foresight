@@ -1,0 +1,477 @@
+{
+ "1_failed": {
+  "speech_end": 1.7,
+  "events": [
+   {
+    "t": 0.953,
+    "words": "open",
+    "finished": false
+   },
+   {
+    "t": 1.164,
+    "words": "open the",
+    "finished": false
+   },
+   {
+    "t": 1.37,
+    "words": "open the fear",
+    "finished": false
+   },
+   {
+    "t": 1.572,
+    "words": "open the failed",
+    "finished": false
+   },
+   {
+    "t": 1.785,
+    "words": "open the failed ticket",
+    "finished": false
+   },
+   {
+    "t": 1.862,
+    "words": "open the fail ticket",
+    "finished": false
+   },
+   {
+    "t": 2.011,
+    "words": "open the fail ticket",
+    "finished": "paused"
+   },
+   {
+    "t": 2.085,
+    "words": "open the failed ticket",
+    "finished": "paused"
+   },
+   {
+    "t": 2.201,
+    "words": "open the failed ticket",
+    "finished": true
+   }
+  ]
+ },
+ "2_correction": {
+  "speech_end": 2.58,
+  "events": [
+   {
+    "t": 0.654,
+    "words": "oops",
+    "finished": false
+   },
+   {
+    "t": 0.862,
+    "words": "open",
+    "finished": false
+   },
+   {
+    "t": 1.061,
+    "words": "open the first",
+    "finished": false
+   },
+   {
+    "t": 1.464,
+    "words": "open the first ticket",
+    "finished": false
+   },
+   {
+    "t": 2.012,
+    "words": "open the first ticket no",
+    "finished": false
+   },
+   {
+    "t": 2.399,
+    "words": "open the first ticket no the second",
+    "finished": false
+   },
+   {
+    "t": 2.588,
+    "words": "open the first ticket no the second one",
+    "finished": false
+   },
+   {
+    "t": 2.908,
+    "words": "open the first ticket no the second one",
+    "finished": "paused"
+   },
+   {
+    "t": 3.113,
+    "words": "open the first ticket no the second one",
+    "finished": true
+   }
+  ]
+ },
+ "3_search": {
+  "speech_end": 1.74,
+  "events": [
+   {
+    "t": 0.349,
+    "words": "so",
+    "finished": false
+   },
+   {
+    "t": 0.559,
+    "words": "search",
+    "finished": false
+   },
+   {
+    "t": 0.764,
+    "words": "search for",
+    "finished": false
+   },
+   {
+    "t": 0.964,
+    "words": "search for print",
+    "finished": false
+   },
+   {
+    "t": 1.174,
+    "words": "search for printer",
+    "finished": false
+   },
+   {
+    "t": 1.376,
+    "words": "search for printer not",
+    "finished": false
+   },
+   {
+    "t": 1.461,
+    "words": "search for printer not to",
+    "finished": false
+   },
+   {
+    "t": 1.727,
+    "words": "search for printer not working",
+    "finished": false
+   },
+   {
+    "t": 2.11,
+    "words": "search for printer not working",
+    "finished": "paused"
+   },
+   {
+    "t": 2.301,
+    "words": "search for printer not working",
+    "finished": true
+   }
+  ]
+ },
+ "4_restart": {
+  "speech_end": 2.06,
+  "events": [
+   {
+    "t": 0.646,
+    "words": "please",
+    "finished": false
+   },
+   {
+    "t": 0.871,
+    "words": "please start",
+    "finished": false
+   },
+   {
+    "t": 1.047,
+    "words": "restart",
+    "finished": false
+   },
+   {
+    "t": 1.29,
+    "words": "please start the",
+    "finished": false
+   },
+   {
+    "t": 1.539,
+    "words": "restart the print",
+    "finished": false
+   },
+   {
+    "t": 1.867,
+    "words": "restart the print surface",
+    "finished": false
+   },
+   {
+    "t": 2.078,
+    "words": "restart the print service",
+    "finished": false
+   },
+   {
+    "t": 2.408,
+    "words": "restart the print service",
+    "finished": "paused"
+   },
+   {
+    "t": 2.612,
+    "words": "restart the print service",
+    "finished": true
+   }
+  ]
+ },
+ "5_notepad": {
+  "speech_end": 2.41,
+  "events": [
+   {
+    "t": 0.355,
+    "words": "open up",
+    "finished": false
+   },
+   {
+    "t": 0.568,
+    "words": "of a load back",
+    "finished": false
+   },
+   {
+    "t": 0.762,
+    "words": "of a load pad",
+    "finished": false
+   },
+   {
+    "t": 0.978,
+    "words": "of a notepad and",
+    "finished": false
+   },
+   {
+    "t": 1.165,
+    "words": "open notepad and write",
+    "finished": false
+   },
+   {
+    "t": 1.582,
+    "words": "open notepad and write call",
+    "finished": false
+   },
+   {
+    "t": 1.78,
+    "words": "open notepad and write call rap",
+    "finished": false
+   },
+   {
+    "t": 1.997,
+    "words": "open notepad and write call ravi",
+    "finished": false
+   },
+   {
+    "t": 2.198,
+    "words": "open notepad and write call ravi at",
+    "finished": false
+   },
+   {
+    "t": 2.389,
+    "words": "open notepad and write call ravi at fire",
+    "finished": false
+   },
+   {
+    "t": 2.598,
+    "words": "open notepad and write call ravi at 5",
+    "finished": false
+   },
+   {
+    "t": 2.712,
+    "words": "open notepad and write call ravi at 5",
+    "finished": "paused"
+   },
+   {
+    "t": 3.028,
+    "words": "open notepad and write call ravi at 5",
+    "finished": true
+   }
+  ]
+ },
+ "6_devices": {
+  "speech_end": 1.73,
+  "events": [
+   {
+    "t": 0.749,
+    "words": "show",
+    "finished": false
+   },
+   {
+    "t": 0.954,
+    "words": "show me",
+    "finished": false
+   },
+   {
+    "t": 1.173,
+    "words": "show me the difference",
+    "finished": false
+   },
+   {
+    "t": 1.345,
+    "words": "show me the device",
+    "finished": false
+   },
+   {
+    "t": 1.563,
+    "words": "show me the devices",
+    "finished": false
+   },
+   {
+    "t": 1.761,
+    "words": "show me the devices tab",
+    "finished": false
+   },
+   {
+    "t": 2.102,
+    "words": "show me the devices tab",
+    "finished": "paused"
+   },
+   {
+    "t": 2.294,
+    "words": "show me the devices tab",
+    "finished": true
+   }
+  ]
+ },
+ "7_assign": {
+  "speech_end": 1.59,
+  "events": [
+   {
+    "t": 0.351,
+    "words": "i'm sorry",
+    "finished": false
+   },
+   {
+    "t": 0.552,
+    "words": "assigned",
+    "finished": false
+   },
+   {
+    "t": 0.766,
+    "words": "assign this",
+    "finished": false
+   },
+   {
+    "t": 0.961,
+    "words": "assign this technique",
+    "finished": false
+   },
+   {
+    "t": 1.17,
+    "words": "assign this ticket",
+    "finished": false
+   },
+   {
+    "t": 1.674,
+    "words": "assign this ticket to me",
+    "finished": false
+   },
+   {
+    "t": 1.91,
+    "words": "assign this ticket to me",
+    "finished": "paused"
+   },
+   {
+    "t": 2.116,
+    "words": "assign this ticket to me",
+    "finished": true
+   }
+  ]
+ },
+ "8_vpn": {
+  "speech_end": 1.96,
+  "events": [
+   {
+    "t": 0.652,
+    "words": "open",
+    "finished": false
+   },
+   {
+    "t": 0.845,
+    "words": "open the",
+    "finished": false
+   },
+   {
+    "t": 1.073,
+    "words": "open the vb",
+    "finished": false
+   },
+   {
+    "t": 1.286,
+    "words": "open the vpn",
+    "finished": false
+   },
+   {
+    "t": 1.476,
+    "words": "open the vpn technology",
+    "finished": false
+   },
+   {
+    "t": 1.656,
+    "words": "open the vpn ticket as",
+    "finished": false
+   },
+   {
+    "t": 1.882,
+    "words": "open the vpn ticket and check",
+    "finished": false
+   },
+   {
+    "t": 2.096,
+    "words": "open the vpn ticket and check it",
+    "finished": false
+   },
+   {
+    "t": 2.31,
+    "words": "open the vpn ticket and check it",
+    "finished": "paused"
+   },
+   {
+    "t": 2.499,
+    "words": "open the vpn ticket and check it",
+    "finished": true
+   }
+  ]
+ },
+ "9_create": {
+  "speech_end": 1.92,
+  "events": [
+   {
+    "t": 0.451,
+    "words": "create",
+    "finished": false
+   },
+   {
+    "t": 0.656,
+    "words": "created",
+    "finished": false
+   },
+   {
+    "t": 0.848,
+    "words": "create a new",
+    "finished": false
+   },
+   {
+    "t": 1.063,
+    "words": "create a new technology",
+    "finished": false
+   },
+   {
+    "t": 1.277,
+    "words": "create a new ticket",
+    "finished": false
+   },
+   {
+    "t": 1.628,
+    "words": "create a new ticket for",
+    "finished": false
+   },
+   {
+    "t": 1.755,
+    "words": "create a new ticket for running",
+    "finished": false
+   },
+   {
+    "t": 1.963,
+    "words": "create a new ticket for ravi",
+    "finished": false
+   },
+   {
+    "t": 2.312,
+    "words": "create a new ticket for ravi",
+    "finished": "paused"
+   },
+   {
+    "t": 2.501,
+    "words": "create a new ticket for ravi",
+    "finished": true
+   }
+  ]
+ }
+}

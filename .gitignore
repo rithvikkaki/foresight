@@ -1,0 +1,10 @@
+.venv/
+.browser*/
+__pycache__/
+models/
+video/
+voice_check/
+submission/
+*.wav
+.env
+experiments/out_gemini-3.5-flash-lite.txt

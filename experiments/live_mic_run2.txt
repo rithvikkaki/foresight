@@ -1,0 +1,10 @@
+Second run with Rithvik's own voice and laptop microphone, 23 Dec 2026, after the "did you mean" fix.
+Copied from the terminal. Before the "ah yes" fix.
+
+heard "uh" | 2 calls | did nothing (right)
+heard "open file ticket" | 4 calls | Did you mean "Ticket 4821: Printer not working, Failed"? (right; not answered)
+Opened ticket 4822 | 955 ms | heard "open first ticket no no no the second one" | 5 calls
+Restart Print Spooler, asked for a yes | 527 ms | heard "restart print service" | 1 call
+heard "ah yes" | 4 calls | did nothing and dropped the question (WRONG)
+heard "yes" | did nothing (because of the line above)
+Devices | 954 ms | heard "show me the devices tab" | 4 calls

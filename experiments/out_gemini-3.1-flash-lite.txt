@@ -1,0 +1,17 @@
+
+=== gemini-3.1-flash-lite
+latency n=11 median 882 ms, min 575, max 2282, under 1 s: 6/11, errors 13
+ok  settled 7/7  wrong-early 0  open the failed ticket and check it  ['HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', '3']
+ok  settled 1/5  wrong-early 0  search for printer not working  ['2', '2', '2', '2', '2']
+BAD settled None/5  wrong-early 0  restart the VPN gateway please  ['HTTP429', 'HTTP429', '9', 'HTTP429', 'HTTP429']
+ok  settled 7/8  wrong-early 3  open the first ticket no the second one  ['HTTP503', 'WAIT', '3', '3', '3', 'HTTP429', '4', '4']
+BAD settled None/4  wrong-early 0  restart the print service  ['WAIT', 'WAIT', 'HTTP429', 'HTTP429']
+BAD settled None/5  wrong-early 0  show me the devices tab  ['HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429']
+BAD settled None/5  wrong-early 0  assign this ticket to me  ['HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429']
+BAD settled None/3  wrong-early 0  delete this ticket  ['HTTP429', 'HTTP429', 'HTTP429']
+BAD settled None/4  wrong-early 0  open the VPN ticket  ['HTTP429', 'HTTP429', 'HTTP429', 'HTTP429']
+BAD settled None/5  wrong-early 0  can you go to reports  ['HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429']
+BAD settled None/6  wrong-early 0  create a new ticket for Ravi  ['HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429']
+BAD settled None/8  wrong-early 0  open the closed ticket sorry the failed one  ['HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429']
+BAD settled None/5  wrong-early 0  what is the weather today  ['HTTP429', 'HTTP429', 'HTTP429', 'HTTP429', 'HTTP429']
+full sentence right 3/13 | right before the last word 2/12 | wrong early guesses 3/57 | call errors 55

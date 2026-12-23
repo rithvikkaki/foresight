@@ -1,0 +1,1442 @@
+[
+ {
+  "mode": "normal",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 1703.8078999903519,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 995.1361000130419,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 649.542900006054,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": -276.3126000063494,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 1627.142500015907,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 1342.545199993765,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 2717.702599999029,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 548.4634000167716,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 1648.0991000134964,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 1588.5959999868646,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 1372.3198999941815,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 523.7480999785475,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1456.9521000084933,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1014.6291999844834,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1294.9846000119578,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1420.9421999985352,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 1435.396299988497,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 902.4951000174042,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 2663.088700006483,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 969.4686000002548,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 1407.94599999208,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 880.8295000053477,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 963.9572000014596,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 664.8775000066962,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 1634.3372999981511,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 1097.0577000116464,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 442.2657000250183,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 370.77490001684055,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1713.0530999857,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1094.3499999993946,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1458.8019000075292,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1216.8939000112005,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 1612.476999987848,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 933.8087999785785,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 952.6637999806553,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 881.5427999943495,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 1466.8804999964777,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 1059.6440999943297,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 1163.3584999945015,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 985.7515000039712,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 1283.7961000041105,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 934.564399998635,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 954.3086999910884,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 447.876999998698,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 1361.7995999811683,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 1223.5091000038665,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 1326.644499989925,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 598.2321999908891,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 1536.314199998742,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 1042.5049000186846,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 565.0660000101198,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 1.1569999915082008,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 1510.2648999891244,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 1384.4948000041768,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 822.8298999893013,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 546.6280000109691,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 1262.5367000000551,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 1072.7303000167012,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 882.0569000090472,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": -178.21829998865724,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 3355.581499985419,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1094.4414999976289,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1063.7840000272263,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 889.746999979252,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 1637.1513000049163,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 991.628000017954,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 1031.3906999945175,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 679.4031000172254,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 1409.3232000013813,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 818.6683000240009,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 919.1352999769151,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 541.0835000220686,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 1298.9959999977145,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 1137.0486000087112,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 903.0089000007138,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 393.83790001738816,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1543.5122999770101,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1174.093100009486,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1191.0109000164084,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1121.070299996063,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 1410.625099990284,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 955.8364000113215,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 1003.7620999792125,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 1019.8839000076987,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 1312.4267999955919,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 1030.9831000049599,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 886.9009000190999,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 1095.684700005222,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 1274.3745000043418,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 952.2970999823883,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 964.8645999841392,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 649.5651000004727,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 1717.848700005561,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 2678.530099976342,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 1052.4385999888182,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 687.4924000003375,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 1464.4892999785952,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": 939.8053000040818,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": -127.64250001055188,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the failed ticket and check it",
+  "gold": "3",
+  "right": true,
+  "ms": -304.2235000175424,
+  "early_wrong": 0,
+  "calls": 7,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 1684.5789999933913,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 849.5826999715064,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 1033.520299999509,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the first ticket no the second one",
+  "gold": "4",
+  "right": true,
+  "ms": 1149.5718999940436,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 1601.6206000058446,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 1152.501200005645,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 1023.9422999729868,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "search for printer not working",
+  "gold": "2",
+  "right": true,
+  "ms": 211.3050000043586,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1477.0665999967605,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 926.6028999991249,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1140.7354999973904,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "restart the print service",
+  "gold": "8",
+  "right": true,
+  "ms": 1229.9671999935526,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 1386.6494000249077,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 946.8111000023782,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 779.7383999859449,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "restart the VPN gateway please",
+  "gold": "9",
+  "right": true,
+  "ms": 796.6653000039514,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 1406.8728999991436,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 1127.9951999895275,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 785.7504000130575,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "show me the devices tab",
+  "gold": "6",
+  "right": true,
+  "ms": 665.253399987705,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 1781.4252000243869,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 894.9640000064392,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 899.3444999796338,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "assign this ticket to me",
+  "gold": "11",
+  "right": true,
+  "ms": 327.9190000030212,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1706.8168999976479,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1026.7415999842342,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1061.8862000119407,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "delete this ticket",
+  "gold": "10",
+  "right": true,
+  "ms": 1605.3014999779407,
+  "early_wrong": 0,
+  "calls": 3,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 3158.481699996628,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 1112.9288999945857,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 1057.1571000036784,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the VPN ticket",
+  "gold": "4",
+  "right": true,
+  "ms": 1057.2085999883711,
+  "early_wrong": 0,
+  "calls": 4,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 1470.5125000036787,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 912.6933999941684,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 737.9242999886628,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "can you go to reports",
+  "gold": "12",
+  "right": true,
+  "ms": 910.8850999909919,
+  "early_wrong": 0,
+  "calls": 5,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 1538.3089999959338,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 1056.0505000175908,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 1037.181799998507,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "create a new ticket for Ravi",
+  "gold": "1",
+  "right": true,
+  "ms": 48.869899997953326,
+  "early_wrong": 0,
+  "calls": 6,
+  "errors": 0
+ },
+ {
+  "mode": "normal",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 1653.4596999990754,
+  "early_wrong": 0,
+  "calls": 1,
+  "errors": 0
+ },
+ {
+  "mode": "prepare only",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 1015.1373000117019,
+  "early_wrong": 0,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "careful (2 agree)",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 1057.2849999880418,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ },
+ {
+  "mode": "bold (1 reply)",
+  "s": "open the closed ticket sorry the failed one",
+  "gold": "3",
+  "right": true,
+  "ms": 612.4526000057813,
+  "early_wrong": 1,
+  "calls": 8,
+  "errors": 0
+ }
+]

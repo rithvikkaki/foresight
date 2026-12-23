@@ -1,0 +1,112 @@
+1_failed speech ends 1.7
+    0.967     open
+    1.142     open the
+    1.36     open the fear
+    1.561     open the failed
+    1.754     open the failed ticket
+    1.811 ... open the failed ticket
+    1.872 ... open the fail ticket
+    2.015 ... open the fail ticket
+    2.217 ... open the failed ticket
+    2.217 END open the failed ticket
+2_correction speech ends 2.58
+    0.66     oops
+    0.865     open
+    1.091     open the first
+    1.475     open the first ticket
+    1.604 ... open the first ticket
+    2.029     open the first ticket no
+    2.029 ... open the first ticket no
+    2.415     open the first ticket no the second
+    2.597     open the first ticket no the second one
+    2.712 ... open the first ticket no the second one
+    2.914 ... open the first ticket no the second one
+    3.092 END open the first ticket no the second one
+3_search speech ends 1.74
+    0.359     so
+    0.566     search
+    0.781     search for
+    0.97     search for print
+    1.176     search for printer
+    1.379     search for printer not
+    1.401 ... search for printer not
+    1.471 ... search for printer not to
+    1.734     search for printer not working
+    1.903 ... search for printer not working
+    2.104 ... search for printer not working
+    2.309 END search for printer not working
+4_restart speech ends 2.06
+    0.669     please
+    0.864     please start
+    1.005 ... please start
+    1.046 ... restart
+    1.208 ... restart
+    1.299 ... please start the
+    1.544     restart the print
+    1.873     restart the print surface
+    2.075     restart the print service
+    2.209 ... restart the print service
+    2.41 ... restart the print service
+    2.614 END restart the print service
+5_notepad speech ends 2.41
+    0.365     open up
+    0.586     of a load back
+    0.768     of a load pad
+    0.953     of a notepad and
+    1.154     open notepad and write
+    1.607     open notepad and write call
+    1.8     open notepad and write call rap
+    2.007     open notepad and write call ravi
+    2.187     open notepad and write call ravi at
+    2.424     open notepad and write call ravi at fire
+    2.51 ... open notepad and write call ravi at fire
+    2.602 ... open notepad and write call ravi at 5
+    2.711 ... open notepad and write call ravi at 5
+    3.007 END open notepad and write call ravi at 5
+6_devices speech ends 1.73
+    0.736     show
+    0.94     show me
+    1.154     show me the difference
+    1.358     show me the device
+    1.563     show me the devices
+    1.771     show me the devices tab
+    1.906 ... show me the devices tab
+    2.112 ... show me the devices tab
+    2.41 END show me the devices tab
+7_assign speech ends 1.59
+    0.357     i'm sorry
+    0.537     assigned
+    0.754     assign this
+    0.954     assign this technique
+    1.116 ... assign this technique
+    1.157 ... assign this ticket
+    1.302 ... assign this ticket
+    1.669     assign this ticket to me
+    1.704 ... assign this ticket to me
+    1.907 ... assign this ticket to me
+    2.112 END assign this ticket to me
+8_vpn speech ends 1.96
+    0.64     open
+    0.844     open the
+    1.054     open the vb
+    1.261     open the vpn
+    1.458     open the vpn technology
+    1.667     open the vpn ticket as
+    1.878     open the vpn ticket and check
+    2.078     open the vpn ticket and check it
+    2.115 ... open the vpn ticket and check it
+    2.315 ... open the vpn ticket and check it
+    2.613 END open the vpn ticket and check it
+9_create speech ends 1.92
+    0.44     create
+    0.65     created
+    0.853     create a new
+    1.054     create a new technology
+    1.248     create a new ticket
+    1.314 ... create a new ticket
+    1.624     create a new ticket for
+    1.757     create a new ticket for running
+    1.966     create a new ticket for ravi
+    2.11 ... create a new ticket for ravi
+    2.31 ... create a new ticket for ravi
+    2.513 END create a new ticket for ravi

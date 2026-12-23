@@ -1,0 +1,11 @@
+First run with Rithvik's own voice and laptop microphone, 23 Dec 2026, about 13:55-13:57.
+Copied from the terminal. Before the "did you mean" and repeat-command fixes.
+
+heard "hello hello" | 1 call | did nothing (right: not a command)
+heard "open the file ticket" | 3 calls | did nothing (WRONG: probably said "failed")
+Opened ticket 4822 | 898 ms | heard "open the photo sticker no no the second one" | 4 calls
+Assign to me | 611 ms | heard "assign this ticket to me" | 2 calls
+Restart Print Spooler, asked for a yes | 504 ms | heard "restart the print service" | 1 call
+heard "restart the print service" again -> cancelled (WRONG: repeating is not a no)
+heard "yes" | did nothing (because of the line above)
+Search tickets | 540 ms | heard "search for the printer not working" | 2 calls

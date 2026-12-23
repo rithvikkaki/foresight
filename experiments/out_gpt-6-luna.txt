@@ -1,0 +1,17 @@
+
+=== gpt-6-luna
+latency n=24 median 1040 ms, min 789, max 1374, under 1 s: 10/24, errors 0
+ok  settled 3/7  wrong-early 0  open the failed ticket and check it  ['WAIT', 'WAIT', '3', '3', '3', '3', '3']
+ok  settled 7/8  wrong-early 1  open the first ticket no the second one  ['WAIT', 'WAIT', 'WAIT', '3', 'WAIT', 'WAIT', '4', '4']
+ok  settled 1/5  wrong-early 0  search for printer not working  ['2', '2', '2', '2', '2']
+ok  settled 3/5  wrong-early 0  restart the VPN gateway please  ['WAIT', 'WAIT', '9', '9', '9']
+ok  settled 3/4  wrong-early 0  restart the print service  ['WAIT', 'WAIT', '8', '8']
+ok  settled 4/5  wrong-early 0  show me the devices tab  ['WAIT', 'WAIT', 'WAIT', '6', '6']
+ok  settled 5/5  wrong-early 0  assign this ticket to me  ['11', '11', 'WAIT', 'WAIT', '11']
+ok  settled 1/3  wrong-early 0  delete this ticket  ['10', '10', '10']
+ok  settled 3/4  wrong-early 0  open the VPN ticket  ['WAIT', 'WAIT', '4', '4']
+ok  settled 5/5  wrong-early 0  can you go to reports  ['WAIT', 'WAIT', 'WAIT', 'WAIT', '12']
+ok  settled 4/6  wrong-early 0  create a new ticket for Ravi  ['WAIT', 'WAIT', 'WAIT', '1', '1', '1']
+ok  settled 7/8  wrong-early 3  open the closed ticket sorry the failed one  ['WAIT', 'WAIT', '5', '5', '5', 'WAIT', '3', '3']
+ok  settled 1/5  wrong-early 0  what is the weather today  ['WAIT', 'WAIT', 'WAIT', 'WAIT', 'WAIT']
+full sentence right 13/13 | right before the last word 10/12 | wrong early guesses 4/57 | call errors 0

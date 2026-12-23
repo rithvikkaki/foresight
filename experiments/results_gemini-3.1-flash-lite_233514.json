@@ -1,0 +1,180 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "lat_ms": [
+  1543.9169999735896,
+  688.6626000050455,
+  656.7055000050459,
+  575.4256999935023,
+  651.0562000039499,
+  1763.4398000082,
+  625.6069999944884,
+  882.3837999952957,
+  2183.817100012675,
+  2282.2931999980938,
+  1348.7191000021994
+ ],
+ "lat_errors": 13,
+ "rows": [
+  {
+   "s": "open the failed ticket and check it",
+   "gold": "3",
+   "known": 3,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "3"
+   ]
+  },
+  {
+   "s": "search for printer not working",
+   "gold": "2",
+   "known": 1,
+   "answers": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "s": "restart the VPN gateway please",
+   "gold": "9",
+   "known": 3,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "9",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "open the first ticket no the second one",
+   "gold": "4",
+   "known": 7,
+   "answers": [
+    "HTTP503",
+    "WAIT",
+    "3",
+    "3",
+    "3",
+    "HTTP429",
+    "4",
+    "4"
+   ]
+  },
+  {
+   "s": "restart the print service",
+   "gold": "8",
+   "known": 3,
+   "answers": [
+    "WAIT",
+    "WAIT",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "show me the devices tab",
+   "gold": "6",
+   "known": 4,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "assign this ticket to me",
+   "gold": "11",
+   "known": 1,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "delete this ticket",
+   "gold": "10",
+   "known": 1,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "open the VPN ticket",
+   "gold": "4",
+   "known": 3,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "can you go to reports",
+   "gold": "12",
+   "known": 5,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "create a new ticket for Ravi",
+   "gold": "1",
+   "known": 1,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "open the closed ticket sorry the failed one",
+   "gold": "3",
+   "known": 7,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429"
+   ]
+  },
+  {
+   "s": "what is the weather today",
+   "gold": "WAIT",
+   "known": 99,
+   "answers": [
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429",
+    "HTTP429"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+second tries sent because the first was slow: 18
+mode                 median ms  9 in 10  slowest    <1 s   right  wrong acts  calls/run  errors
+normal                    1003     1260     1514   22/48   48/48           0        1.0       0
+ask when quiet             614      688      883   48/48   48/48           0        2.2       0
+ask every word             573      707     1117   47/48   48/48           0        5.5       0
+careful (2 agree)          513      584      703   48/48   48/48           3        5.5       0
+bold (1 reply)             304      583      661   48/48   48/48           6        5.5       0

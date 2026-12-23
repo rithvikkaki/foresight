@@ -1,0 +1,562 @@
+{
+ "1_failed": {
+  "speech_end": 1.7,
+  "events": [
+   {
+    "t": 0.967,
+    "words": "open",
+    "finished": false
+   },
+   {
+    "t": 1.142,
+    "words": "open the",
+    "finished": false
+   },
+   {
+    "t": 1.36,
+    "words": "open the fear",
+    "finished": false
+   },
+   {
+    "t": 1.561,
+    "words": "open the failed",
+    "finished": false
+   },
+   {
+    "t": 1.754,
+    "words": "open the failed ticket",
+    "finished": false
+   },
+   {
+    "t": 1.811,
+    "words": "open the failed ticket",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.872,
+    "words": "open the fail ticket",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.015,
+    "words": "open the fail ticket",
+    "finished": "paused"
+   },
+   {
+    "t": 2.217,
+    "words": "open the failed ticket",
+    "finished": "paused"
+   },
+   {
+    "t": 2.217,
+    "words": "open the failed ticket",
+    "finished": true
+   }
+  ]
+ },
+ "2_correction": {
+  "speech_end": 2.58,
+  "events": [
+   {
+    "t": 0.66,
+    "words": "oops",
+    "finished": false
+   },
+   {
+    "t": 0.865,
+    "words": "open",
+    "finished": false
+   },
+   {
+    "t": 1.091,
+    "words": "open the first",
+    "finished": false
+   },
+   {
+    "t": 1.475,
+    "words": "open the first ticket",
+    "finished": false
+   },
+   {
+    "t": 1.604,
+    "words": "open the first ticket",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.029,
+    "words": "open the first ticket no",
+    "finished": false
+   },
+   {
+    "t": 2.029,
+    "words": "open the first ticket no",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.415,
+    "words": "open the first ticket no the second",
+    "finished": false
+   },
+   {
+    "t": 2.597,
+    "words": "open the first ticket no the second one",
+    "finished": false
+   },
+   {
+    "t": 2.712,
+    "words": "open the first ticket no the second one",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.914,
+    "words": "open the first ticket no the second one",
+    "finished": "paused"
+   },
+   {
+    "t": 3.092,
+    "words": "open the first ticket no the second one",
+    "finished": true
+   }
+  ]
+ },
+ "3_search": {
+  "speech_end": 1.74,
+  "events": [
+   {
+    "t": 0.359,
+    "words": "so",
+    "finished": false
+   },
+   {
+    "t": 0.566,
+    "words": "search",
+    "finished": false
+   },
+   {
+    "t": 0.781,
+    "words": "search for",
+    "finished": false
+   },
+   {
+    "t": 0.97,
+    "words": "search for print",
+    "finished": false
+   },
+   {
+    "t": 1.176,
+    "words": "search for printer",
+    "finished": false
+   },
+   {
+    "t": 1.379,
+    "words": "search for printer not",
+    "finished": false
+   },
+   {
+    "t": 1.401,
+    "words": "search for printer not",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.471,
+    "words": "search for printer not to",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.734,
+    "words": "search for printer not working",
+    "finished": false
+   },
+   {
+    "t": 1.903,
+    "words": "search for printer not working",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.104,
+    "words": "search for printer not working",
+    "finished": "paused"
+   },
+   {
+    "t": 2.309,
+    "words": "search for printer not working",
+    "finished": true
+   }
+  ]
+ },
+ "4_restart": {
+  "speech_end": 2.06,
+  "events": [
+   {
+    "t": 0.669,
+    "words": "please",
+    "finished": false
+   },
+   {
+    "t": 0.864,
+    "words": "please start",
+    "finished": false
+   },
+   {
+    "t": 1.005,
+    "words": "please start",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.046,
+    "words": "restart",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.208,
+    "words": "restart",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.299,
+    "words": "please start the",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.544,
+    "words": "restart the print",
+    "finished": false
+   },
+   {
+    "t": 1.873,
+    "words": "restart the print surface",
+    "finished": false
+   },
+   {
+    "t": 2.075,
+    "words": "restart the print service",
+    "finished": false
+   },
+   {
+    "t": 2.209,
+    "words": "restart the print service",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.41,
+    "words": "restart the print service",
+    "finished": "paused"
+   },
+   {
+    "t": 2.614,
+    "words": "restart the print service",
+    "finished": true
+   }
+  ]
+ },
+ "5_notepad": {
+  "speech_end": 2.41,
+  "events": [
+   {
+    "t": 0.365,
+    "words": "open up",
+    "finished": false
+   },
+   {
+    "t": 0.586,
+    "words": "of a load back",
+    "finished": false
+   },
+   {
+    "t": 0.768,
+    "words": "of a load pad",
+    "finished": false
+   },
+   {
+    "t": 0.953,
+    "words": "of a notepad and",
+    "finished": false
+   },
+   {
+    "t": 1.154,
+    "words": "open notepad and write",
+    "finished": false
+   },
+   {
+    "t": 1.607,
+    "words": "open notepad and write call",
+    "finished": false
+   },
+   {
+    "t": 1.8,
+    "words": "open notepad and write call rap",
+    "finished": false
+   },
+   {
+    "t": 2.007,
+    "words": "open notepad and write call ravi",
+    "finished": false
+   },
+   {
+    "t": 2.187,
+    "words": "open notepad and write call ravi at",
+    "finished": false
+   },
+   {
+    "t": 2.424,
+    "words": "open notepad and write call ravi at fire",
+    "finished": false
+   },
+   {
+    "t": 2.51,
+    "words": "open notepad and write call ravi at fire",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.602,
+    "words": "open notepad and write call ravi at 5",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.711,
+    "words": "open notepad and write call ravi at 5",
+    "finished": "paused"
+   },
+   {
+    "t": 3.007,
+    "words": "open notepad and write call ravi at 5",
+    "finished": true
+   }
+  ]
+ },
+ "6_devices": {
+  "speech_end": 1.73,
+  "events": [
+   {
+    "t": 0.736,
+    "words": "show",
+    "finished": false
+   },
+   {
+    "t": 0.94,
+    "words": "show me",
+    "finished": false
+   },
+   {
+    "t": 1.154,
+    "words": "show me the difference",
+    "finished": false
+   },
+   {
+    "t": 1.358,
+    "words": "show me the device",
+    "finished": false
+   },
+   {
+    "t": 1.563,
+    "words": "show me the devices",
+    "finished": false
+   },
+   {
+    "t": 1.771,
+    "words": "show me the devices tab",
+    "finished": false
+   },
+   {
+    "t": 1.906,
+    "words": "show me the devices tab",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.112,
+    "words": "show me the devices tab",
+    "finished": "paused"
+   },
+   {
+    "t": 2.41,
+    "words": "show me the devices tab",
+    "finished": true
+   }
+  ]
+ },
+ "7_assign": {
+  "speech_end": 1.59,
+  "events": [
+   {
+    "t": 0.357,
+    "words": "i'm sorry",
+    "finished": false
+   },
+   {
+    "t": 0.537,
+    "words": "assigned",
+    "finished": false
+   },
+   {
+    "t": 0.754,
+    "words": "assign this",
+    "finished": false
+   },
+   {
+    "t": 0.954,
+    "words": "assign this technique",
+    "finished": false
+   },
+   {
+    "t": 1.116,
+    "words": "assign this technique",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.157,
+    "words": "assign this ticket",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.302,
+    "words": "assign this ticket",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.669,
+    "words": "assign this ticket to me",
+    "finished": false
+   },
+   {
+    "t": 1.704,
+    "words": "assign this ticket to me",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.907,
+    "words": "assign this ticket to me",
+    "finished": "paused"
+   },
+   {
+    "t": 2.112,
+    "words": "assign this ticket to me",
+    "finished": true
+   }
+  ]
+ },
+ "8_vpn": {
+  "speech_end": 1.96,
+  "events": [
+   {
+    "t": 0.64,
+    "words": "open",
+    "finished": false
+   },
+   {
+    "t": 0.844,
+    "words": "open the",
+    "finished": false
+   },
+   {
+    "t": 1.054,
+    "words": "open the vb",
+    "finished": false
+   },
+   {
+    "t": 1.261,
+    "words": "open the vpn",
+    "finished": false
+   },
+   {
+    "t": 1.458,
+    "words": "open the vpn technology",
+    "finished": false
+   },
+   {
+    "t": 1.667,
+    "words": "open the vpn ticket as",
+    "finished": false
+   },
+   {
+    "t": 1.878,
+    "words": "open the vpn ticket and check",
+    "finished": false
+   },
+   {
+    "t": 2.078,
+    "words": "open the vpn ticket and check it",
+    "finished": false
+   },
+   {
+    "t": 2.115,
+    "words": "open the vpn ticket and check it",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.315,
+    "words": "open the vpn ticket and check it",
+    "finished": "paused"
+   },
+   {
+    "t": 2.613,
+    "words": "open the vpn ticket and check it",
+    "finished": true
+   }
+  ]
+ },
+ "9_create": {
+  "speech_end": 1.92,
+  "events": [
+   {
+    "t": 0.44,
+    "words": "create",
+    "finished": false
+   },
+   {
+    "t": 0.65,
+    "words": "created",
+    "finished": false
+   },
+   {
+    "t": 0.853,
+    "words": "create a new",
+    "finished": false
+   },
+   {
+    "t": 1.054,
+    "words": "create a new technology",
+    "finished": false
+   },
+   {
+    "t": 1.248,
+    "words": "create a new ticket",
+    "finished": false
+   },
+   {
+    "t": 1.314,
+    "words": "create a new ticket",
+    "finished": "quiet"
+   },
+   {
+    "t": 1.624,
+    "words": "create a new ticket for",
+    "finished": false
+   },
+   {
+    "t": 1.757,
+    "words": "create a new ticket for running",
+    "finished": false
+   },
+   {
+    "t": 1.966,
+    "words": "create a new ticket for ravi",
+    "finished": false
+   },
+   {
+    "t": 2.11,
+    "words": "create a new ticket for ravi",
+    "finished": "quiet"
+   },
+   {
+    "t": 2.31,
+    "words": "create a new ticket for ravi",
+    "finished": "paused"
+   },
+   {
+    "t": 2.513,
+    "words": "create a new ticket for ravi",
+    "finished": true
+   }
+  ]
+ }
+}
