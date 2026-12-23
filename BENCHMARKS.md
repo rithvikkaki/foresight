@@ -63,15 +63,18 @@ never acted. This test found it.
 
 ## Misheard words
 
-27 typed phrases, 4 tries each (`experiments/misheard.py`), such as "open the clothes ticket":
+27 typed phrases, 4 tries each, run twice (`experiments/misheard.py`), such as "open the clothes ticket":
 
-| Result | Of 108 |
+| Result | Of 216 |
 |---|---|
-| right control at once | 28 |
-| offered the right control with "Did you mean ...?" | 32 |
-| rightly did nothing (chatter) | 36 |
-| offered a control it should not have, such as for "open the ticket" or "close the window" | 12 |
-| pressed a wrong control | 0 |
+| right control at once | 54 |
+| offered the right control with "Did you mean ...?" | 65 |
+| rightly did nothing (chatter) | 73 |
+| offered a control it should not have, such as for "open the ticket" or "close the window" | 23 |
+| pressed a wrong control | 1 |
+
+The wrong press came in the second run: "open the closet ticket" (closed) opened the failed ticket.
+The second run is saved in `experiments/misheard_run2.txt`.
 
 ## Two seconds the benchmark missed
 
@@ -95,10 +98,10 @@ phrases on the real names, 8 tries each (`experiments/rules_check.py`), showed t
 - The rules did not say that searching means the search field.
 - Controls were numbered, and the model mixed up control 3 with ticket 482**3**. They have letters now.
 
-| | Right, of 160 | Wrong control |
+| | Right | Wrong control |
 |---|---|---|
-| before | 149 | 8 |
-| after | 157 | 0 (3 were "not sure", which leads to a question) |
+| before | 149 of 160 | 8 |
+| after, two runs | 311 of 320 | 0 (9 were "not sure") |
 
 The race above now uses the real page's names.
 
